@@ -3,7 +3,7 @@ The CMDB API is written as a mod_perl app to be run in apache.
 PREREQUISTES
 The following software is required to be installed prior to attempting to run the CMDB:
 
-optconfig: https://github.com/proofpoint/optconfig
+optconfig: https://github.com/noms-ops/optconfig
 
 and any perl modules:
 * Apache2::Request (libapreq2)
